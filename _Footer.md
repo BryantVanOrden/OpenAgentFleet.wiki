@@ -1,0 +1,1 @@
+OpenAgentFleet · MIT · [Repository](https://github.com/BryantVanOrden/OpenAgentFleet) · [`pip install open-agent-fleet`](https://pypi.org/project/open-agent-fleet/) · Found the docs claiming something the code doesn't do? [That's the bug we most want filed.](https://github.com/BryantVanOrden/OpenAgentFleet/issues)
