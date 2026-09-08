@@ -28,18 +28,28 @@ first administrator account — there are no default credentials anywhere.
 
 ## 3. Connect a model
 
-Console → **Engines** → add a provider. For a LAN Ollama:
+Open the console (http://localhost:8081) and sign in. The chat leads with a
+setup card: **Find my model** scans this machine for Ollama, LM Studio,
+llama.cpp or vLLM, picks the best model, measures whether it can see
+screenshots (it is shown a red square and asked the colour), and registers it.
+If your engine lives on another box, **I have an address** takes its URL; the
+same thing from the keyboard is `/setup http://host:11434`.
 
-- **Base URL**: `http://YOUR-OLLAMA-HOST:11434`
-- **Model**: any installed vision-capable model (the agent loop looks at
-  screenshots, so vision matters — e.g. a `*-vision` tag)
+Prefer to do it by hand? Console → **AI engines** → add a provider. For a LAN
+Ollama:
+
+- **Kind**: OpenAI-compatible, **Base URL**: `http://YOUR-OLLAMA-HOST:11434/v1`
+- **Model**: a vision-capable model if you have one (the agent loop looks at
+  screenshots); a text-only model still works, driving from the accessibility
+  tree instead
 
 More providers and fallback chains: [[Connecting-Models]].
 
 ## 4. Talk to the fleet
 
-The home screen is one chat with every agent. `/new fleet_manager Oaf` provisions
-a bot from the chat; `/bots` lists who is up; then just say what you want done —
+The home screen is one chat with every agent. The setup card's next button,
+**Create a bot**, provisions one; `/new fleet_manager Oaf` does the same from
+the keyboard; `/bots` lists who is up; then just say what you want done —
 name a bot to address it, or name nobody and the running fleet divides the work.
 `/help` lists every command. Long goals are fine: a bot keeps working across step
 windows until it has seen the result work on screen, filing a progress alert at
