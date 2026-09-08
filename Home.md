@@ -14,6 +14,7 @@ the code so it can't drift from it.
 | I want to… | Go to |
 |---|---|
 | Run it in 10 minutes | [[Quickstart]] |
+| Talk to the whole fleet and use `/` commands | [[Quickstart]] (§4) |
 | Point it at my own models (Ollama, OpenAI, Anthropic…) | [[Connecting-Models]] |
 | Script it from Python / the terminal | [[Python-SDK-and-fleetctl]] |
 | Boot a sandbox as a real virtual machine | [[The-QEMU-VM-Tier]] |
