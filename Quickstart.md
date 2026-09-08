@@ -36,7 +36,16 @@ Console → **Engines** → add a provider. For a LAN Ollama:
 
 More providers and fallback chains: [[Connecting-Models]].
 
-## 4. Deploy a bot and give it a goal
+## 4. Talk to the fleet
+
+The home screen is one chat with every agent. `/new fleet_manager Oaf` provisions
+a bot from the chat; `/bots` lists who is up; then just say what you want done —
+name a bot to address it, or name nobody and the running fleet divides the work.
+`/help` lists every command. Long goals are fine: a bot keeps working across step
+windows until it has seen the result work on screen, filing a progress alert at
+each boundary you can cancel from.
+
+## 4b. Or deploy a bot by hand and give it a goal
 
 Console → **Fleet** → deploy a bot (pick an archetype, or a blank one). Its
 desktop appears as a live stream when it's ready. Type a goal into **Assign
