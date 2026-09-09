@@ -69,6 +69,28 @@ Two things worth trying in the first five minutes:
 - **Turn shell access off** for a bot (bot settings). The agent is forced
   through the GUI, which is the honest demo of what the product does.
 
+## 4c. Sessions: let Oaf work on your PC or phone
+
+Beside the fleet channel, the chat keeps **sessions** — each a conversation
+with Oaf scoped, like a Claude Code session, to a device and a working folder.
+
+```bash
+pip install open-agent-fleet
+fleetctl login
+fleetctl host --root ~/Code/my-project      # exposes one folder; asks before commands and writes
+```
+
+Then in the console (or the app): **+** in the sessions rail → tap the header →
+pick your PC and a folder under the one you exposed. From there Oaf reads and
+edits files, runs commands (you approve each in the `fleetctl host` terminal,
+or pass `--yes`), runs any `/command`, asks bots and hands the fleet work — and
+every tool call shows in the thread. Drop or paste files and images and Oaf
+sees them. `/goal <what to reach>` keeps it working with check-ins until done;
+`/loop 30m <what to do>` repeats; `/jobs` and `/cancel <id>` manage them. On
+the phone, Settings → *Let Oaf use this phone* connects it for notifications,
+links, clipboard and speech. The threads bots keep between themselves are
+listed in the same rail.
+
 ## 5. Verify the installation (optional but satisfying)
 
 ```bash
