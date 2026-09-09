@@ -35,6 +35,7 @@ fleetctl [--url URL] [--token TOKEN] <command>
 | `login` / `config` | Store the URL and token |
 | `list` / `ps` / `inspect` | Fleet state |
 | `deploy` / `run` | Provision a bot; hand it a goal |
+| `host` | Attach this PC to your sessions with Oaf: `fleetctl host --root <folder>` polls for work and asks in the terminal before running a command or writing a file (`--yes` to skip asking) |
 | `swarm` | Multi-agent swarms |
 | `pipeline` | Parallel DAG pipelines |
 | `vault` | The shared work catalog |
