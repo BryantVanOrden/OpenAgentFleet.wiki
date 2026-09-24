@@ -17,6 +17,8 @@ the code so it can't drift from it.
 | Talk to the whole fleet and use `/` commands | [[Quickstart]] (§4) |
 | Give Oaf a folder on my PC or phone and work in sessions | [[Quickstart]] (§4c) |
 | Point it at my own models (Ollama, OpenAI, Anthropic…) | [[Connecting-Models]] |
+| Arrange agents in an org chart and hand out tickets | [[Org-Chart-Tickets-and-External-Agents]] |
+| Put Claude Code, Codex, Hermes or OpenClaw beside the desktops | [[Org-Chart-Tickets-and-External-Agents]] (§3) |
 | Script it from Python / the terminal | [[Python-SDK-and-fleetctl]] |
 | Boot a sandbox as a real virtual machine | [[The-QEMU-VM-Tier]] |
 | Restrict what an agent can reach on the network | [[Egress-Policies]] |

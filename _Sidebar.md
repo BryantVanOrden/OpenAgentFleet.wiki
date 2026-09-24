@@ -4,6 +4,7 @@
 - [[Quickstart]]
 - [[Connecting-Models]]
 - [[Python-SDK-and-fleetctl]]
+- [[Org-Chart-Tickets-and-External-Agents]]
 
 **Going deeper**
 - [[The-QEMU-VM-Tier]]
